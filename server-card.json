@@ -1,13 +1,27 @@
 {
 	"$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
 	"name": "com.wrapfortesla/wraps",
-	"version": "1.1.0",
+	"version": "1.2.0",
 	"title": "Wrap for Tesla",
-	"description": "Search digital Tesla Paint Shop wraps, free or credit-priced, with template sizes and upload rules.",
+	"description": "Search free digital Tesla Paint Shop wraps and get template sizes and upload rules.",
 	"websiteUrl": "https://wrapfortesla.com",
-	"repository": { "url": "https://github.com/CloudZou/wrap-for-tesla-mcp", "source": "github" },
-	"remotes": [{ "type": "streamable-http", "url": "https://wrapfortesla.com/mcp" }],
+	"repository": {
+		"url": "https://github.com/CloudZou/wrap-for-tesla-mcp",
+		"source": "github"
+	},
+	"remotes": [
+		{
+			"type": "streamable-http",
+			"url": "https://wrapfortesla.com/mcp"
+		}
+	],
 	"_meta": {
-		"com.pulsemcp/remotes": [{ "url": "https://wrapfortesla.com/mcp", "authentication": "open", "cost": "free" }]
+		"com.pulsemcp/remotes": [
+			{
+				"url": "https://wrapfortesla.com/mcp",
+				"authentication": "open",
+				"cost": "free"
+			}
+		]
 	}
 }

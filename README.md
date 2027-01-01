@@ -13,7 +13,7 @@ Not affiliated with, endorsed by or sponsored by Tesla, Inc. Tesla and its model
 
 | Tool | What it does | Inputs |
 | --- | --- | --- |
-| `search_wraps` | Search the public gallery of 200 wraps. Returns titles, prices, preview images and page links. | `query` (words about the look, English), `model` (a model line like `model-y` or an exact version like `model-y-2025-premium`), `style` (`racing`, `camo`, `nature`, `retro`, `abstract`, `other`), `limit` (1–20) — all optional |
+| `search_wraps` | Search the public gallery of 200 free wraps. Returns titles, prices, preview images and page links. | `query` (words about the look, English), `model` (a model line like `model-y` or an exact version like `model-y-2025-premium`), `style` (`racing`, `camo`, `nature`, `retro`, `abstract`, `other`), `limit` (1–20) — all optional |
 | `get_wrap` | Details of one wrap: the exact car it fits, price, preview picture, page with 3D view and PNG download, upload steps. | `slug` |
 | `get_wrap_template` | Template size, panel orientation and template link for a Tesla model, plus the file rules and how to load a wrap with the Tesla app or a USB drive. | `model` |
 
